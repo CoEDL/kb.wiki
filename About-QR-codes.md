@@ -2,6 +2,8 @@
 
 QR codes can be used as labels containing information about the thing they are attached to, or as a way of sharing a link to some content. They can be scanned by QR code apps (some devices' cameras have built-in code scanners) to access the content or open the link, removing the need to type link URLs.
 
+For language resources, QR codes are useful as a way of sharing links to language audio or video that is hosted on a website. 
+
 
 The main types of QR codes are:
 
@@ -35,18 +37,21 @@ Dynamic codes are plain or design codes which redirect the destination url throu
 
 ## How to make a code
 
-1. Prepare the audio.
+1. Record the audio or video at the highest quality you can.
 
-2. Publish each audio file at the final destination.
+2. Reformat audio as MP3 for broader compatibility (keep higher-quality WAVs for archival and other purposes).
 
-3. Make a plain text file and write a list of each file's full URL.
-   eg https://server.com/folder/file.mp3
+3. Organise some hosting where you will be able to publish the files (look for hosts that you can pre-pay more than ten years' worth of hosting in advance, or consider Amazon or Google cloud storage.
 
-4. Verify each url by copying from the text file, pasting into a browser location field and browsing to it. Check that the file plays at that url.
+4. Publish each audio file at the final destination and work out the file's URL. You may need support from a tech person to do this eg https://server.com/folder/file.mp3
 
-5. Once a URL has been verified, open the [QR code site](http://goqr.me/#t=url) and paste it into the qr code generator field.
+5. Make a **plain text** file and write a list with each file's full URL.
 
-6. Click the Download button to build the qr code image. There are options for colour, file type and size. If you know what the final print size will be set that. Otherwise, make a big one and Download it as a PNG (vector) image which can scale without going fuzzy.
+6. Verify each url by copying from the text file, pasting into a browser location field and browsing to it. Check that the file plays at that url.
+
+7. Once a URL has been verified, open the [QR code site](http://goqr.me/#t=url) and paste it into the qr code generator field.
+
+8. Click the Download button to build the qr code image. There are options for colour, file type and size. If you know what the final print size will be set that. Otherwise, make a big one and Download it as a PNG (vector) image which can scale without going fuzzy.
 
    
 
