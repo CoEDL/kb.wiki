@@ -1,5 +1,8 @@
 
 
+QR codes can be used as labels containing information about the thing they are attached to, or as a way of sharing a link to some content. They can be scanned by QR code apps (some devices' cameras have built-in code scanners) to access the content or open the link, removing the need to type link URLs.
+
+
 The main types of QR codes are:
 
 1. Plain
@@ -8,7 +11,7 @@ The main types of QR codes are:
 
 ## Plain codes
 
-Here's an example of a plain code. Scanning this image with a code reader app on a mobile will open a website. Camera apps on some devices will be able to read QR codes without needing a seperate app.
+Here's an example of a plain code. Scanning this image will open a webpage.
 
 ![qr](assets/qr-codes/code.png)
 
