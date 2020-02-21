@@ -10,11 +10,11 @@ The main types of QR codes are:
 
 Here's an example of a plain code. Scanning this image with a code reader app on a mobile will open a website. Camera apps on some devices will be able to read QR codes without needing a seperate app.
 
-![qr](/Users/bbb/Desktop/qr/code.png)
+![qr](assets/qr-codes/code.png)
 
 All QR codes should conform to a standard, so they can be read by the broadest spectrum of scanners. You don't need to know all the detail in the following image showing the code structure, it's enough to know that some parts of the code are used for things like identifying that the image is a QR code, to align it, as well as the data.
 
-![qr](/Users/bbb/Desktop/qr/structure.png)
+![qr](assets/qr-codes/structure.png)
 
 The data 'blocks' have a high amount of redundancy, so a code can be partially obscured and still scan. This feature is used by some designers to change the style of the code while still getting it to scan. Up to 30% of the data blacks can be missing or obstructed and the code still scan. Note that if 30% of the design is changed, then the scanner will need to see the code perfectly to be able to read it. In practise, scanning is often done in poor lighting conditions etc, so it's better to not change the image too much so that the scanner has a better chance of reading.
 
@@ -22,7 +22,7 @@ The data 'blocks' have a high amount of redundancy, so a code can be partially o
 
 The tooth image below is an example of a design code. Notice that within the custom shape, a plain code is hiding.  See the finder patterns? The plain code is what's doing the work, the rest is simply decoration! This method can be used by designers to change the shape of the code without affecting it's readability, but the pattern outside that inner square is not used in the scan. [More design codes here](https://www.qrlicious.com/index.php/gallery/). Try and spot the actual code within each design. It's worth reading the FAQs at that site too. To make design codes, generate a plain code first, then add the exterior shape in an image editing program like Photoshop or Illustrator.
 
-![design](/Users/bbb/Desktop/qr/design.png)
+![design](assets/qr-codes/design.png)
 
 [Here's another provider of design scans.](http://www.visualead.com/) Not free, but interesting to see what they're doing. They seem to have come up with some tech that combines images with codes and pushing the percentage of the code that is legible to the limits. Worth reading their tech info for a very general description of their method. Given the work required in making design codes, I'd be suprised if there were any free providers of this style of code.
 
