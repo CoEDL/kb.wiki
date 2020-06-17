@@ -13,7 +13,7 @@ The main types of QR codes are:
 
 ## Plain codes
 
-Here's an example of a plain code. Scanning this image will open a webpage.
+Here's an example of a plain code. Scanning this image will open a webpage (www.gambay.com.au which is a map of Aboriginal and Torres Strait Islander languages).
 
 ![qr](assets/qr-codes/code.png)
 
