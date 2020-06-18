@@ -1,8 +1,8 @@
 
 
-QR codes can be used as labels containing information about the thing they are attached to, or as a way of sharing a link to some content. They can be scanned by QR code apps (some devices' cameras have built-in code scanners) to access the content or open the link, removing the need to type link URLs.
+QR codes can be used as labels containing information about the thing they are attached to, or as a way of sharing a link to some content. They can be scanned by QR code apps to access the content or open the link, removing the need to type link URLs. Some cameras in phones and tablets have built-in code scanners, making it a convenient way to open a link.
 
-For language resources, QR codes are useful as a way of sharing links to language audio or video that is hosted on a website. 
+For language resources, a QR code can be a useful way of sharing a link to a language audio or video recording that is hosted on a website. 
 
 
 The main types of QR codes are:
@@ -13,7 +13,7 @@ The main types of QR codes are:
 
 ## Plain codes
 
-Here's an example of a plain code. Scanning this image will open a webpage (www.gambay.com.au which is a map of Aboriginal and Torres Strait Islander languages).
+Here's an example of a plain code. Scanning this image will open a webpage. This particular code will open www.gambay.com.au which is a map of Aboriginal and Torres Strait Islander languages.
 
 ![qr](assets/qr-codes/code.png)
 
